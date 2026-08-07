@@ -288,14 +288,14 @@
 	<label>Delta Stream</label>
 	<description>Alter the local weather to conjure strong winds that will override other active weather based conditions, additionally, allies will obtain the tailwind hediff, boosting their movement speed while enemies will obtain the headwind hediff, slowing them down.</description>
 	<iconPath>UI_CycloneSTNL/Abilities/Delta</iconPath>
-	<abilityClass>VPE_Cyclone.Ability_ForceCondition</abilityClass>
+	<abilityClass>SentinelFramework_STNL.Ability_ForceCondition</abilityClass>
 	<durationTime>60000</durationTime>
 	<durationTimeStatFactors>
 	<PsychicSensitivity>1</PsychicSensitivity>
 	</durationTimeStatFactors>
 	<needsTicking>true</needsTicking>
 	<castTime>180</castTime>
-	<chance>0</chance>
+	<!-- <chance>0</chance> -->
 	<targetMode>Self</targetMode>
 	<castSound>Psycast_Neuroquake_Effect</castSound>
 	<showUndrafted>true</showUndrafted>
@@ -310,7 +310,7 @@
 				<li>VPE_DisarmingGaleSTNL</li>
 			</prerequisites>
 		</li>
-		<li Class="VPE_Cyclone.AbilityForceCondiExt">
+		<li Class="SentinelFramework_STNL.AbilityForceCondiExt">
 			<conditionDef>DeltaStreamSTNL</conditionDef>
 			<global>false</global>
 			<scaleDuraWithSensi>true</scaleDuraWithSensi>
