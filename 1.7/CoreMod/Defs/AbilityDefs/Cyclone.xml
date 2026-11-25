@@ -9,7 +9,7 @@
 	<description>Conjure a strong gust of wind, pushing the target creature away from the caster.</description>
 	<iconPath>UI_CycloneSTNL/Abilities/Push</iconPath>
 	<abilityClass>VPE_Cyclone.Ability_WindPush</abilityClass>
-	<castTime>120</castTime>
+	<castTime>30</castTime>
 	<range>15.5</range>
 	<durationTime>675000</durationTime>
 	<targetMode>Pawn</targetMode>
@@ -43,7 +43,7 @@
 	<description>Conjure a strong gust of wind, pulling the target creature towards the caster's general direction.</description>
 	<iconPath>UI_CycloneSTNL/Abilities/Pull</iconPath>
 	<abilityClass>VPE_Cyclone.Ability_WindPull</abilityClass>
-	<castTime>120</castTime>
+	<castTime>30</castTime>
 	<range>15.5</range>
 	<targetMode>Pawn</targetMode>
 	<targetingParameters>
