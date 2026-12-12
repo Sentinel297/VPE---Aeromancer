@@ -141,7 +141,7 @@
   <HediffDef>
     <defName>VPE_Cyclone_HypoxiaSTNL</defName>
     <label>Hypoxia</label>
-    <description>This creature has had oxygen forcefully taken from their lungs, repeated deprivation of oxygen will be fatal.</description>
+    <description>This creature has had oxygen forcefully taken from its lungs, repeated deprivation of oxygen will be fatal.</description>
     <hediffClass>HediffWithComps</hediffClass>
     <defaultLabelColor>(0.7, 1.0, 0.7)</defaultLabelColor>
     <lethalSeverity>1</lethalSeverity>
@@ -202,26 +202,26 @@
     </stages>
   </HediffDef>
   
-    <HediffDef>
-    <defName>VPE_Cyclone_UpdraftSTNL</defName>
-    <label>Updraft</label>
-    <description>This person possess the ability to temporarily create a controlled burst of wind below their feet, allowing them to jump to target locations.</description>
-    <hediffClass>HediffWithComps</hediffClass>
-    <defaultLabelColor>(0, 0.9, 0.9)</defaultLabelColor>
-    <comps>
+<HediffDef>
+	<defName>VPE_Cyclone_UpdraftSTNL</defName>
+	<label>Updraft</label>
+	<description>This person possess the ability to temporarily create a controlled burst of wind below their feet, allowing them to jump to target locations.</description>
+	<hediffClass>HediffWithComps</hediffClass>
+	<defaultLabelColor>(0, 0.9, 0.9)</defaultLabelColor>
+	<abilities>
+		<li>UpdraftJumpSTNL</li>
+	</abilities>
+	<stages>
+		<li>
+      </li>
+	</stages>
+	<comps>
 		<li Class="HediffCompProperties_Disappears">
 			<disappearsAfterTicks>2500</disappearsAfterTicks>
 			<showRemainingTime>True</showRemainingTime>
 		</li>
-    </comps>
-    <stages>
-      <li>
-      </li>
-    </stages>
-	<abilities>
-	<li>UpdraftJumpSTNL</li>
-	</abilities>
-  </HediffDef>
+	</comps>
+</HediffDef>
   
   
   <AbilityDef>
